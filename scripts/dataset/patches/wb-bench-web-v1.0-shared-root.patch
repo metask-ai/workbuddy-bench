@@ -1,0 +1,21 @@
+diff --git a/datasets/wb-bench-web-v1.0/shared/verifier/profile.py b/datasets/wb-bench-web-v1.0/shared/verifier/profile.py
+index e2e15ed..0e1c1bf 100644
+--- a/datasets/wb-bench-web-v1.0/shared/verifier/profile.py
++++ b/datasets/wb-bench-web-v1.0/shared/verifier/profile.py
+@@ -19,6 +19,7 @@ from workbuddy_bench.judge.core import (
+     ScoreResult,
+ )
+ from workbuddy_bench.judge.core.routing import verifier_llm_route_from_mapping
++from workbuddy_bench.judge.registry import find_dataset_root
+ from .evidence import (
+     ReportEvidenceCollector,
+     SetupEvidenceCollector,
+@@ -552,7 +553,7 @@ def _is_package_mode(
+ 
+ 
+ def _container_verifier_dir(task_dir: Path) -> Path | None:
+-    package_dir = task_dir.parent.parent / "shared" / "verifier" / "container" / "web_verifier"
++    package_dir = find_dataset_root(task_dir) / "shared" / "verifier" / "container" / "web_verifier"
+     return package_dir if package_dir.is_dir() else None
+ 
+ 

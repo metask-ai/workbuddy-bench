@@ -53,3 +53,14 @@ install` of all 70 task Dockerfiles; nothing else changes.
 
 Checked on a Linux x86_64 Docker host: `design-token-component-board-L2-045`
 fails to build from the published archive and builds with the patch applied.
+
+## `wb-bench-web-v1.0-shared-root.patch`
+
+`shared/verifier/profile.py` found the container-side web verifier at
+`task_dir.parent.parent / "shared"`, which only holds when tasks sit in
+`<dataset>/tasks/<task>`. Every other dataset lookup goes through
+`workbuddy_bench.judge.registry.find_dataset_root`, the nearest ancestor holding
+`dataset.toml`. With any other layout (for example a dataset laid out flat, task
+directories beside `dataset.toml`), the lookup returned `None` and the web
+verifier package was never uploaded. The patch uses `find_dataset_root` here too;
+the published layout resolves to the same directory as before.
