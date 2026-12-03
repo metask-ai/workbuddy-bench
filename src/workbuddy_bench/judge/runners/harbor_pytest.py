@@ -224,15 +224,16 @@ class HarborPytestRuleJudgeRunner(RuleJudgeRunner):
         )
 
     async def _download_verifier_dir(self, context: EvaluationContext) -> None:
-        if getattr(self.environment.capabilities, "mounted", False):
-            return
         verifier_dir = context.verifier_dir
         host_verifier_dir = context.host_paths.get("verifier_dir")
-        if verifier_dir and host_verifier_dir:
-            await self.environment.download_dir(
-                source_dir=verifier_dir,
-                target_dir=Path(host_verifier_dir),
-            )
+        if not verifier_dir or not host_verifier_dir:
+            return
+        if self.environment.is_path_mounted(verifier_dir, Path(host_verifier_dir)):
+            return
+        await self.environment.download_dir(
+            source_dir=verifier_dir,
+            target_dir=Path(host_verifier_dir),
+        )
 
     async def _cleanup_previous_results(self, context: EvaluationContext) -> None:
         host_verifier_dir = context.host_paths.get("verifier_dir")
