@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any, Mapping
 
 from harbor.models.trial.paths import EnvironmentPaths
+from harbor.utils.env import resolve_env_vars
 
 from workbuddy_bench.judge.core import ArtifactWriter, EvaluationContext, ScoreResult
 from workbuddy_bench.judge.runners.rule.script_verifier_resilience import (
@@ -24,13 +25,15 @@ def merged_verifier_env(
     """Merge task, verifier, and override env blocks in runtime precedence order."""
 
     env: dict[str, str] = {str(key): str(value) for key, value in (base or {}).items()}
+    declared: dict[str, str] = {}
     task_env = getattr(getattr(verifier.task, "config", None), "verifier", None)
     if task_env is not None:
-        env.update({str(k): str(v) for k, v in getattr(task_env, "env", {}).items()})
+        declared.update({str(k): str(v) for k, v in getattr(task_env, "env", {}).items()})
     if getattr(verifier, "verifier_env", None):
-        env.update({str(k): str(v) for k, v in verifier.verifier_env.items()})
+        declared.update({str(k): str(v) for k, v in verifier.verifier_env.items()})
     if getattr(verifier, "override_env", None):
-        env.update({str(k): str(v) for k, v in verifier.override_env.items()})
+        declared.update({str(k): str(v) for k, v in verifier.override_env.items()})
+    env.update(resolve_env_vars(declared))
     if prepend_pythonpath:
         env["PYTHONPATH"] = _prepend_path(prepend_pythonpath, env.get("PYTHONPATH"))
     return env
