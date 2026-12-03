@@ -1,0 +1,840 @@
+diff --git a/datasets/wb-bench-web-v1.0/tasks/animated-explainer-L3-028/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/animated-explainer-L3-028/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/animated-explainer-L3-028/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/animated-explainer-L3-028/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/atmosphere-game-L4-035/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/atmosphere-game-L4-035/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/atmosphere-game-L4-035/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/atmosphere-game-L4-035/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/blog-editor-draft-recovery-L4-059/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/blog-editor-draft-recovery-L4-059/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/blog-editor-draft-recovery-L4-059/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/blog-editor-draft-recovery-L4-059/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/browser-clipper-extension-L4-005/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/browser-clipper-extension-L4-005/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/browser-clipper-extension-L4-005/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/browser-clipper-extension-L4-005/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/canvas-webgl-scene-L4-026/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/canvas-webgl-scene-L4-026/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/canvas-webgl-scene-L4-026/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/canvas-webgl-scene-L4-026/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/chart-generation-L2-025/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/chart-generation-L2-025/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/chart-generation-L2-025/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/chart-generation-L2-025/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/checkout-incident-analysis-L4-049/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/checkout-incident-analysis-L4-049/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/checkout-incident-analysis-L4-049/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/checkout-incident-analysis-L4-049/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/city-article-theme-variants-L4-066/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/city-article-theme-variants-L4-066/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/city-article-theme-variants-L4-066/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/city-article-theme-variants-L4-066/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/claims-drawer-state-review-report-L3-071/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/claims-drawer-state-review-report-L3-071/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/claims-drawer-state-review-report-L3-071/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/claims-drawer-state-review-report-L3-071/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/cohort-retention-dashboard-L4-054/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/cohort-retention-dashboard-L4-054/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/cohort-retention-dashboard-L4-054/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/cohort-retention-dashboard-L4-054/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/compile-repair-L4-008/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/compile-repair-L4-008/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/compile-repair-L4-008/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/compile-repair-L4-008/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/config-diff-review-console-L3-062/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/config-diff-review-console-L3-062/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/config-diff-review-console-L3-062/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/config-diff-review-console-L3-062/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/content-review-sla-chart-L4-067/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/content-review-sla-chart-L4-067/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/content-review-sla-chart-L4-067/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/content-review-sla-chart-L4-067/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/csv-import-mapping-wizard-L4-037/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/csv-import-mapping-wizard-L4-037/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/csv-import-mapping-wizard-L4-037/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/csv-import-mapping-wizard-L4-037/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/csv-mapper-component-tests-L3-053/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/csv-mapper-component-tests-L3-053/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/csv-mapper-component-tests-L3-053/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/csv-mapper-component-tests-L3-053/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/data-storytelling-L4-034/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/data-storytelling-L4-034/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/data-storytelling-L4-034/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/data-storytelling-L4-034/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/dense-saas-visual-refactor-L3-046/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/dense-saas-visual-refactor-L3-046/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/dense-saas-visual-refactor-L3-046/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/dense-saas-visual-refactor-L3-046/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/design-token-component-board-L2-045/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/design-token-component-board-L2-045/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/design-token-component-board-L2-045/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/design-token-component-board-L2-045/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/dispatch-health-chart-extension-L3-069/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/dispatch-health-chart-extension-L3-069/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/dispatch-health-chart-extension-L3-069/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/dispatch-health-chart-extension-L3-069/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/document-table-to-web-L3-021/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/document-table-to-web-L3-021/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/document-table-to-web-L3-021/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/document-table-to-web-L3-021/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/event-countdown-page-L2-031/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/event-countdown-page-L2-031/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/event-countdown-page-L2-031/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/event-countdown-page-L2-031/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/expense-wizard-state-repair-L4-060/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/expense-wizard-state-repair-L4-060/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/expense-wizard-state-repair-L4-060/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/expense-wizard-state-repair-L4-060/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/experiment-result-story-L3-056/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/experiment-result-story-L3-056/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/experiment-result-story-L3-056/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/experiment-result-story-L3-056/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/file-manager-workflow-L3-044/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/file-manager-workflow-L3-044/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/file-manager-workflow-L3-044/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/file-manager-workflow-L3-044/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/firmware-card-interaction-tests-L3-074/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/firmware-card-interaction-tests-L3-074/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/firmware-card-interaction-tests-L3-074/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/firmware-card-interaction-tests-L3-074/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/fixture-and-golden-tests-L4-017/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/fixture-and-golden-tests-L4-017/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/fixture-and-golden-tests-L4-017/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/fixture-and-golden-tests-L4-017/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/flaky-repro-stabilization-L3-018/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/flaky-repro-stabilization-L3-018/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/flaky-repro-stabilization-L3-018/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/flaky-repro-stabilization-L3-018/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/framework-migration-preserve-behavior-L4-023/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/framework-migration-preserve-behavior-L4-023/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/framework-migration-preserve-behavior-L4-023/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/framework-migration-preserve-behavior-L4-023/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/help-center-doc-pack-L4-050/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/help-center-doc-pack-L4-050/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/help-center-doc-pack-L4-050/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/help-center-doc-pack-L4-050/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/html-report-generation-L2-004/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/html-report-generation-L2-004/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/html-report-generation-L2-004/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/html-report-generation-L2-004/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/interaction-state-authoring-L3-027/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/interaction-state-authoring-L3-027/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/interaction-state-authoring-L3-027/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/interaction-state-authoring-L3-027/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/kanban-drag-state-L3-042/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/kanban-drag-state-L3-042/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/kanban-drag-state-L3-042/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/kanban-drag-state-L3-042/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/markdown-release-editor-L4-038/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/markdown-release-editor-L4-038/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/markdown-release-editor-L4-038/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/markdown-release-editor-L4-038/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/miniprogram-source-structure-L2-041/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/miniprogram-source-structure-L2-041/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/miniprogram-source-structure-L2-041/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/miniprogram-source-structure-L2-041/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/misleading-chart-repair-L3-055/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/misleading-chart-repair-L3-055/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/misleading-chart-repair-L3-055/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/misleading-chart-repair-L3-055/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/mobile-booking-flow-L4-036/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/mobile-booking-flow-L4-036/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/mobile-booking-flow-L4-036/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/mobile-booking-flow-L4-036/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/mobile-product-detail-design-L3-047/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/mobile-product-detail-design-L3-047/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/mobile-product-detail-design-L3-047/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/mobile-product-detail-design-L3-047/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/night-library-feature-page-L3-065/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/night-library-feature-page-L3-065/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/night-library-feature-page-L3-065/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/night-library-feature-page-L3-065/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/observability-shareable-view-L4-068/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/observability-shareable-view-L4-068/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/observability-shareable-view-L4-068/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/observability-shareable-view-L4-068/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/particle-boundary-simulation-L3-029/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/particle-boundary-simulation-L3-029/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/particle-boundary-simulation-L3-029/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/particle-boundary-simulation-L3-029/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/playwright-mobile-regression-suite-L4-052/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/playwright-mobile-regression-suite-L4-052/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/playwright-mobile-regression-suite-L4-052/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/playwright-mobile-regression-suite-L4-052/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/portfolio-showcase-L2-032/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/portfolio-showcase-L2-032/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/portfolio-showcase-L2-032/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/portfolio-showcase-L2-032/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/product-landing-page-L3-033/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/product-landing-page-L3-033/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/product-landing-page-L3-033/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/product-landing-page-L3-033/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/pwa-offline-checklist-L4-039/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/pwa-offline-checklist-L4-039/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/pwa-offline-checklist-L4-039/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/pwa-offline-checklist-L4-039/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/reading-queue-state-recovery-tests-L4-073/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/reading-queue-state-recovery-tests-L4-073/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/reading-queue-state-recovery-tests-L4-073/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/reading-queue-state-recovery-tests-L4-073/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/release-note-migration-guide-L4-051/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/release-note-migration-guide-L4-051/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/release-note-migration-guide-L4-051/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/release-note-migration-guide-L4-051/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/release-readiness-review-L4-019/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/release-readiness-review-L4-019/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/release-readiness-review-L4-019/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/release-readiness-review-L4-019/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/research-homepage-visual-repair-L3-064/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/research-homepage-visual-repair-L3-064/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/research-homepage-visual-repair-L3-064/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/research-homepage-visual-repair-L3-064/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/review-card-queue-persistence-L4-063/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/review-card-queue-persistence-L4-063/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/review-card-queue-persistence-L4-063/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/review-card-queue-persistence-L4-063/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/rollout-support-static-page-L2-058/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/rollout-support-static-page-L2-058/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/rollout-support-static-page-L2-058/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/rollout-support-static-page-L2-058/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/root-cause-localization-L3-013/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/root-cause-localization-L3-013/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/root-cause-localization-L3-013/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/root-cause-localization-L3-013/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/root-cause-localization-L3-015/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/root-cause-localization-L3-015/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/root-cause-localization-L3-015/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/root-cause-localization-L3-015/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/routing-console-L4-006/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/routing-console-L4-006/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/routing-console-L4-006/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/routing-console-L4-006/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/rule-builder-preview-L4-043/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/rule-builder-preview-L4-043/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/rule-builder-preview-L4-043/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/rule-builder-preview-L4-043/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/runbook-handoff-conversion-L3-072/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/runbook-handoff-conversion-L3-072/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/runbook-handoff-conversion-L3-072/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/runbook-handoff-conversion-L3-072/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/schedule-reschedule-flow-L4-061/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/schedule-reschedule-flow-L4-061/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/schedule-reschedule-flow-L4-061/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/schedule-reschedule-flow-L4-061/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/sdk-status-compatibility-matrix-L4-057/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/sdk-status-compatibility-matrix-L4-057/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/sdk-status-compatibility-matrix-L4-057/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/sdk-status-compatibility-matrix-L4-057/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/search-suggest-error-handling-L3-011/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/search-suggest-error-handling-L3-011/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/search-suggest-error-handling-L3-011/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/search-suggest-error-handling-L3-011/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/security-privacy-permission-review-L4-020/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/security-privacy-permission-review-L4-020/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/security-privacy-permission-review-L4-020/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/security-privacy-permission-review-L4-020/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/snake-gameplay-implementation-L3-010/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/snake-gameplay-implementation-L3-010/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/snake-gameplay-implementation-L3-010/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/snake-gameplay-implementation-L3-010/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/state-sync-table-workflow-L3-009/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/state-sync-table-workflow-L3-009/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/state-sync-table-workflow-L3-009/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/state-sync-table-workflow-L3-009/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/support-flow-sankey-state-repair-L4-070/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/support-flow-sankey-state-repair-L4-070/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/support-flow-sankey-state-repair-L4-070/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/support-flow-sankey-state-repair-L4-070/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/support-inbox-triage-L3-040/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/support-inbox-triage-L3-040/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/support-inbox-triage-L3-040/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/support-inbox-triage-L3-040/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/survey-form-workflow-L4-030/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/survey-form-workflow-L4-030/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/survey-form-workflow-L4-030/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/survey-form-workflow-L4-030/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/svg-chart-diagram-refactor-L4-024/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/svg-chart-diagram-refactor-L4-024/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/svg-chart-diagram-refactor-L4-024/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/svg-chart-diagram-refactor-L4-024/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/test-derivation-L2-016/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/test-derivation-L2-016/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/test-derivation-L2-016/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/test-derivation-L2-016/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/text-spec-dashboard-implementation-L3-001/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/text-spec-dashboard-implementation-L3-001/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/text-spec-dashboard-implementation-L3-001/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/text-spec-dashboard-implementation-L3-001/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/ui-state-rebuild-L3-007/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/ui-state-rebuild-L3-007/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/ui-state-rebuild-L3-007/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/ui-state-rebuild-L3-007/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/visual-qa-report-L3-048/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/visual-qa-report-L3-048/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/visual-qa-report-L3-048/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/visual-qa-report-L3-048/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
+diff --git a/datasets/wb-bench-web-v1.0/tasks/workflow-backoffice-L4-002/environment/Dockerfile b/datasets/wb-bench-web-v1.0/tasks/workflow-backoffice-L4-002/environment/Dockerfile
+index 75f69cb..686f7ac 100644
+--- a/datasets/wb-bench-web-v1.0/tasks/workflow-backoffice-L4-002/environment/Dockerfile
++++ b/datasets/wb-bench-web-v1.0/tasks/workflow-backoffice-L4-002/environment/Dockerfile
+@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     ca-certificates \
+     curl \
+     git \
++    libatomic1 \
+     procps \
+     xz-utils \
+     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.xz" \
