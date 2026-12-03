@@ -120,6 +120,9 @@ uv run ./scripts/run.sh --job <slug>            # run it
 Results land under `results/`. The full set of job and model fields is documented
 in [`configs/README.md`](configs/README.md).
 
+To run the tasks with your own Harbor 0.26 setup and agents instead of
+`run.sh`, see [`docs/harbor-integration.md`](docs/harbor-integration.md).
+
 ## Citation & license
 
 Licensed under the Tencent license. See [`LICENSE`](LICENSE).

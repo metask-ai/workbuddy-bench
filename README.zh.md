@@ -111,6 +111,9 @@ uv run ./scripts/run.sh --job <slug>            # 正式跑
 结果落在 `results/` 下。job 与 model 的完整字段说明见
 [`configs/README.md`](configs/README.md)。
 
+不经过 `run.sh`、用自己的 Harbor 0.26 和 agent 跑这些题目，见
+[`docs/harbor-integration.md`](docs/harbor-integration.md)。
+
 ## 引用与许可
 
 采用 Tencent 许可，见 [`LICENSE`](LICENSE)。

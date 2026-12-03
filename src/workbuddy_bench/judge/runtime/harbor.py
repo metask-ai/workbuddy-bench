@@ -106,12 +106,11 @@ class HarborAttemptRuntime:
         source_dir: str | None = None,
         target_dir: Path | None = None,
     ) -> None:
-        if getattr(self.environment.capabilities, "mounted", False):
+        source_dir = source_dir or self.container_verifier_dir
+        target_dir = target_dir or self.host_verifier_dir
+        if self.environment.is_path_mounted(source_dir, target_dir):
             return
-        await self.environment.download_dir(
-            source_dir=source_dir or self.container_verifier_dir,
-            target_dir=target_dir or self.host_verifier_dir,
-        )
+        await self.environment.download_dir(source_dir=source_dir, target_dir=target_dir)
 
     def env(
         self,

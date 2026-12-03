@@ -368,6 +368,22 @@ def ensure_task_user(
     return changed
 
 
+def prepare_tasks(
+    tasks_path: Path,
+    *,
+    agent_user: str | None = None,
+    verifier_user: str | None = None,
+) -> dict[str, int]:
+    """Apply every run-time task rewrite in place; returns per-rewrite change counts."""
+    return {
+        "compose_changed": ensure_host_gateway_compose(tasks_path),
+        "composite_contract_changed": ensure_composite_verifier_contract(tasks_path),
+        "user_changed": ensure_task_user(
+            tasks_path, agent_user=agent_user, verifier_user=verifier_user
+        ),
+    }
+
+
 def main() -> int:
     import argparse
 
@@ -381,19 +397,12 @@ def main() -> int:
                         help="Inject [verifier].user into each task.toml (default: leave as-is/root)")
     args = parser.parse_args()
 
-    compose_changed = ensure_host_gateway_compose(args.tasks_path)
-    composite_contract_changed = ensure_composite_verifier_contract(args.tasks_path)
-    user_changed = ensure_task_user(
+    changed = prepare_tasks(
         args.tasks_path,
         agent_user=args.agent_user or None,
         verifier_user=args.verifier_user or None,
     )
-    print(
-        "Prepared Harbor tasks: "
-        f"compose_changed={compose_changed} "
-        f"composite_contract_changed={composite_contract_changed} "
-        f"user_changed={user_changed}"
-    )
+    print("Prepared Harbor tasks: " + " ".join(f"{k}={v}" for k, v in changed.items()))
     return 0
 
 
