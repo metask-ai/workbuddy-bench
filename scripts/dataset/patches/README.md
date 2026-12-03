@@ -42,3 +42,14 @@ shared verifier's own prepare and judge commands run as `dev`:
 |------|------------:|-----------:|------------:|
 | add_support_for_dependencies | 0.0 | 1.0 | 0.0 |
 | properly_render_double_braces | 0.0 | 1.0 | 0.25 |
+
+## `wb-bench-web-v1.0-playwright-libatomic.patch`
+
+Every Web task's image failed to build: the Dockerfile installs the latest
+`playwright` from PyPI, whose bundled Node driver needs `libatomic.so.1`, and
+`python:3.12-slim` does not have it. `python3 -m playwright install --with-deps
+chromium` then exits 127. The patch adds `libatomic1` to the first `apt-get
+install` of all 70 task Dockerfiles; nothing else changes.
+
+Checked on a Linux x86_64 Docker host: `design-token-component-board-L2-045`
+fails to build from the published archive and builds with the patch applied.
