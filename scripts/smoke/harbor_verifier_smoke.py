@@ -24,6 +24,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+import uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -81,7 +82,7 @@ def stage_task(task_dir: Path, root: Path) -> Path:
 
 
 def run_trial(task_dir: Path, *, jobs_dir: Path, judge_url: str) -> dict:
-    job_name = f"smoke-{task_dir.name}"
+    job_name = f"smoke-{task_dir.name}-{uuid.uuid4().hex[:8]}"
     command = [
         str(Path(sys.executable).parent / "harbor"),
         "run",
@@ -98,7 +99,9 @@ def run_trial(task_dir: Path, *, jobs_dir: Path, judge_url: str) -> dict:
         "--ve", "WORKBUDDY_VERIFIER_LLM_MODEL=fake-judge",
     ]
     print(f"[smoke] {task_dir.name}: harbor run", flush=True)
-    subprocess.run(command, check=False)
+    completed = subprocess.run(command, check=False)
+    if completed.returncode != 0:
+        return {"ok": False, "error": f"harbor run exited {completed.returncode}"}
     results = sorted((jobs_dir / job_name).glob("*/result.json"))
     if not results:
         return {"ok": False, "error": "no trial result.json"}
